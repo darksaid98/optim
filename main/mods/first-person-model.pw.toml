@@ -1,13 +1,13 @@
 name = "First-person Model"
-filename = "firstperson-fabric-2.7.3-mc26.3.jar"
+filename = "firstperson-fabric-2.8.0-mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/H5XMjpHi/versions/Z05WZTy2/firstperson-fabric-2.7.3-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/H5XMjpHi/versions/habJ03jb/firstperson-fabric-2.8.0-mc26.3.jar"
 hash-format = "sha512"
-hash = "769b045e5ecc5a002ced00e60989ee4bf34dc54d44598c70ff10508bb4b56b0830495af40213c05486eebd4aa1e45de1e293fbedf270f22363b1a519d1d4e6a8"
+hash = "f9987538660d7daa4824f18aa4589c6e81706f84a1333e496a5f7932873ff50cb7b4f9f8d9e438f7d523c1af58dc966c612e4e4f41cb07446e9466815281930c"
 
 [update]
 [update.modrinth]
 mod-id = "H5XMjpHi"
-version = "Z05WZTy2"
+version = "habJ03jb"
